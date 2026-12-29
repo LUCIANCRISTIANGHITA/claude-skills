@@ -1,0 +1,9 @@
+{
+  "name": "leakcheck",
+  "description": "Check train, validation and test data for leakage before trusting a model's score",
+  "version": "0.1.0",
+  "author": {
+    "name": "Lucian-Cristian"
+  },
+  "license": "Apache-2.0"
+}

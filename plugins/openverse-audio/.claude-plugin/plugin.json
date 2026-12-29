@@ -1,0 +1,9 @@
+{
+  "name": "openverse-audio",
+  "description": "Search and download openly licensed sounds, keeping licence and credit next to every file",
+  "version": "0.1.0",
+  "author": {
+    "name": "Lucian-Cristian"
+  },
+  "license": "Apache-2.0"
+}
